@@ -1,4 +1,9 @@
 # 🧠 Early Alzheimer's Disease Risk Screening System
+**Live Screening App:** https://early-alzheimer-s-disease-risk-screening-system.streamlit.app/
+## Live Application Preview
+
+![Early Alzheimer's Risk Screening App](images/streamlit_app.png)
+
 
 An end-to-end Machine Learning classification and clinical decision-support screening application built to flag individuals at elevated risk of early-stage Alzheimer's disease using cognitive scores, functional assessments, symptoms, and patient health metrics.
 
